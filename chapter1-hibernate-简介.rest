@@ -10,8 +10,8 @@
 	     User.hbm.xml
 	(3)映射类文件:User.java
 	(4)主要API组件
-		a. Configuration:用于加载主配置文件,获取数据库连接信息
-	    b. SessionFactory:用于创建Session对象,封装了映射信息以及与定义的SQL
+	a. Configuration:用于加载主配置文件,获取数据库连接信息
+	b. SessionFactory:用于创建Session对象,封装了映射信息以及与定义的SQL
         c. Session:用于对象操作.完成增加,删除,修改,查询操作.
         d.Transaction:用于事务处理.进行增加,删除,修改时需要使用.
       因为Hibernate中自动提交功能是关闭的.
